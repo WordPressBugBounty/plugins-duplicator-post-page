@@ -4,7 +4,7 @@ Tags: clone page, copy posts, duplicate pages, duplicate post, duplicate posts
 Requires at least: 6.1
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.3.8
+Stable tag: 1.3.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -50,14 +50,6 @@ Whether you're managing a large content library or building websites for clients
 
 📺 **Watch how it works:**
 [https://www.youtube.com/watch?v=GzBJW-NE1l8](https://www.youtube.com/watch?v=GzBJW-NE1l8)
-
----
-
-### 🌟 You May Also Like
-
-Looking to build stunning websites **faster with Feed**?
-
-Ohara – Feed Builder For YouTube
 
 ---
 
