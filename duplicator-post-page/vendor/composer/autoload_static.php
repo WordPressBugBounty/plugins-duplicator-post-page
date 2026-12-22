@@ -7,14 +7,14 @@ namespace Composer\Autoload;
 class ComposerStaticInite6d71f695182a3e50f7811e5d6819e0a
 {
     public static $prefixLengthsPsr4 = array (
-        'D' => 
+        'D' =>
         array (
             'DuplicatorPostPage\\' => 19,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'DuplicatorPostPage\\' => 
+        'DuplicatorPostPage\\' =>
         array (
             0 => __DIR__ . '/../..' . '/includes',
         ),

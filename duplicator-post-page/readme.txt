@@ -4,7 +4,7 @@ Tags: clone page, copy posts, duplicate pages, duplicate post, duplicate posts
 Requires at least: 6.1
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.3.9
+Stable tag: 1.3.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -118,6 +118,15 @@ Yes, the duplicated post or page will retain all metadata and taxonomies associa
 ---
 
 == Changelog ==
+
+= 1.3.10 =
+* Create weekly-release.yml
+* Update Match Current version
+* update
+* update term
+* Update duplicator-post-page.php
+* Update readme.txt
+* Update Pot Generation
 
 = 1.3.5 =
 * Improved: Readme updates with clearer duplicate post, duplicate page, clone post and clone page instructions.
